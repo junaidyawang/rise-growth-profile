@@ -14,7 +14,7 @@ A responsive web application based on the RISE framework (*Response to Setbacks,
 
 2. **Facilitator Dashboard (Password-Protected):**
    - Access via the **Facilitator** button at the top right.
-   - Default master password: `rise2026` (can be changed anytime directly in the Dashboard settings).
+   - 
    - **Collective Workshop Analytics**: View overall mean score, peak strength pillar, and top growth area across the entire cohort.
    - **Maturity Level Distribution**: Breakdown of participant counts across the 4 reflection tiers.
    - **Facilitator Debrief Guide**: Actionable talking points and reflection prompts generated based on the cohort's weakest pillar.
